@@ -62,7 +62,7 @@ class Vite {
         $fileName = basename($fileThemePath);
         $fileNameWithoutExtension = substr($fileName, 0, (int) strrpos($fileName, '.'));
 
-        $manifestPath = $this->distPath . '/.vite/manifest.json';
+        $manifestPath = $this->distPath . '/manifest.json';
         if (!file_exists($manifestPath)) {
             return $returnedArray;
         }
