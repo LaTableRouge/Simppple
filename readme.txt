@@ -1,9 +1,9 @@
 === Simppple ===
 Contributors: latablerouge, bobbymcbobbyface
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.2.9
+Stable tag: 1.3.0
 WC requires at least: 8.4.0
 WC tested up to: 11.0.1
 License: GPLv3 or later
@@ -18,6 +18,9 @@ Simppple comes with some style variations to help the creativity of the site bui
 Simppple also come with a out of the box custom style for Woocommerce.
 
 == Changelog ==
+
+= 1.3.0 =
+* WP 7.2 compatibility: no theme-level code changes required
 
 = 1.2.9 =
 * Released: August 14, 2026

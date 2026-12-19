@@ -78,7 +78,7 @@ module.exports = {
 		'selector-no-qualifying-type': null,
 		'shorthand-property-no-redundant-values': null,
 		'value-no-vendor-prefix': null,
-		'@stylistic/media-feature-range-operator-space-after': 'always',
-		'@stylistic/media-feature-range-operator-space-before': 'always'
+		'@stylistic/scss/media-feature-range-operator-space-after': 'always',
+		'@stylistic/scss/media-feature-range-operator-space-before': 'always'
 	}
 }

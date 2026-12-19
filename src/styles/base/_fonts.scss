@@ -8,7 +8,7 @@
 @use '..//abstracts/variables' as *;
 @use '../../fonts/icomoon/variables' with (
   $icomoon-font-path: '#{$fonts-path}/icomoon/fonts',
-	$icomoon-font-family: map.get($fonts, 'icons', 'name')
+  $icomoon-font-family: map.get($fonts, 'icons', 'name')
 );
 @use '../../fonts/icomoon/style';
 
