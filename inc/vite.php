@@ -30,7 +30,7 @@ class Vite {
     public function __construct() {
         $this->distUri = get_template_directory_uri() . '/' . self::DIST_FOLDER;
         $this->distPath = get_template_directory() . '/' . self::DIST_FOLDER;
-        $this->version = '1.2.9';
+        $this->version = '1.3.0';
         $this->paramsName = 'wpparams';
         $this->params = [
             'ajax_url' => admin_url('admin-ajax.php'),
@@ -326,7 +326,7 @@ class Vite {
         $this->paramsEnqueued = true;
         $handle = 'simppple_vite_params';
 
-        wp_register_script($handle, '', [], $this->version, false);
+        wp_register_script($handle, false, [], $this->version, false);
         wp_localize_script($handle, $this->paramsName, $this->params);
         wp_enqueue_script($handle);
     }
