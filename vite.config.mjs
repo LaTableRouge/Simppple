@@ -288,7 +288,7 @@ export default defineConfig(async ({ command }) => {
 			minify: isProduction ? 'oxc' : false,
 			outDir: distPath,
 			emptyOutDir: true,
-			manifest: true,
+			manifest: 'manifest.json',
 			// ssrManifest: true,
 			sourcemap: !isProduction,
 			target: ['es2020', 'edge88', 'firefox78', 'chrome87', 'safari14'],
